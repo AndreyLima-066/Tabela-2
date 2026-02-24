@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula de JAVASCRIPT</title>
+    <link rel="stylesheet" href="style/style.css">
+
+<script>
+    function minhaFuncao() {
+
+       var auxiliar = prompt("Digite um numero: ")
+
+
+    switch(auxiliar) {
+        case "1":
+            document.getElementById("um").innerHTML = '<img src ="imagens/bigZ.jpg">'
+            break
+        case "2": 
+            document.getElementById("dois").innerHTML = '<img src ="imagens/cadu.jpg">'
+            break
+        case "3": 
+            document.getElementById("tres").innerHTML = '<img src ="imagens/JoaoFrango.jpg">'
+            break
+        case "4": 
+            document.getElementById("quatro").innerHTML = '<img src ="imagens/tankEvans.jpg">'
+            break
+        case "5": 
+            document.getElementById("cinco").innerHTML = '<img src ="imagens/capitao.jpg">'
+            break
+        case "6":  
+            document.getElementById("seis").innerHTML = '<img src ="imagens/global.jpg">'
+            break             
+        default:
+            alert("NÚMERO INVÁLIDO")
+    } 
+    
+    }
+</script>
+
+</head>
+
+<body>
+
+    <header class="menu-lista">
+       <h1> Aula de JAVASCRIPT </h1>
+    </header>
+
+    <section>
+        
+    <table>
+        <tr><td colspan="3">  TESTE DE CLIQUES </td></tr>
+        <tr><td id="um"> 1 </td> <td id="dois"> 2</td> <td id="tres"> 3</td></tr>
+        <tr><td id="quatro"> 4 </td> <td id="cinco"> 5 </td><td id="seis"> 6 </td></tr>
+        <tr><td colspan="3"><button type="button" onclick="minhaFuncao()"> Clique aqui</button> <button> Limpar Tudo</button></td></tr>
+        
+ 
+    </table>
+    </section>
+    
+
+    
+    
+</body>
+</html>

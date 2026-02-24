@@ -1,0 +1,29 @@
+@charset "UTF-8";
+
+body {
+    background-color: azure;
+}
+
+table {
+    font-weight: bolder;
+
+    margin: auto;
+    border-width: 10px;
+    text-align: center;
+    border: solid gold;
+    background-color: gold;
+    color: azure;
+    border-collapse: collapse ;
+}
+
+tr td {
+    border: solid red;
+    padding: 30px;
+}
+
+button {
+    background-color: orange;
+    color: azure;
+    border: outset yellow;
+    border-radius: 10px;
+}
